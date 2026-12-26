@@ -1,0 +1,6 @@
+{
+  "name": "Meridian ERP",
+  "description": "Modular enterprise resource planning platform for multi-company accounting, inventory, sales, procurement, HR, POS, manufacturing, and installment finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
